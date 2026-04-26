@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm here ☕
 
-<!--
-**ariana1986-go/ariana1986-go** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **ariana1986-go**, a builder of things.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👯 Looking to collaborate on open source
+- ⚡ Fun fact: I write code while drinking coffee
+- 🔭 Currently working on personal side projects
+- 🧠 Lifelong learner
+- 🎨 Code is poetry
+
+## Tech
+
+`PostgreSQL` `Kafka` `Svelte` `Phoenix` `Elasticsearch`
+
+---
+
+_Dark mode forever._
